@@ -1,0 +1,19 @@
+# Secretos (OWASP A02/A07)
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs temporales (el log de auditoria se versiona explicitamente)
+*.log
+!logs/auditoria_noc.log
+
+# Entornos virtuales
+venv/
+.venv/
+env/
+ENV/
+
+# VS Code
+.vscode/
