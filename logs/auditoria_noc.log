@@ -1,0 +1,10 @@
+2026-11-29 06:50:28 | INICIO | Vigilante NOC iniciado
+2026-11-29 06:50:30 | ALERTA CRITICA OSPF | RTR-CORE-HUARAZ solo tiene 3 vecino(s) activo(s) (esperados: 4)
+2026-11-29 06:50:32 | REPARACION | RTR-SUC-CARAZ | Loopback20 en estado 'administratively down/down' -> ejecutando no shutdown
+2026-11-29 06:50:33 | REPARACION | RTR-SUC-CARAZ | Loopback20 - comando no shutdown aplicado
+2026-11-29 06:50:44 | CAIDA | RTR-SUC-YUNGAY (192.168.1.4) inalcanzable por SSH (timeout)
+2026-11-29 06:51:03 | ALERTA CRITICA OSPF | RTR-CORE-HUARAZ solo tiene 3 vecino(s) activo(s) (esperados: 4)
+2026-11-29 06:51:09 | CAIDA | RTR-SUC-YUNGAY (192.168.1.4) inalcanzable por SSH (timeout)
+2026-11-29 06:51:28 | ALERTA CRITICA OSPF | RTR-CORE-HUARAZ solo tiene 3 vecino(s) activo(s) (esperados: 4)
+2026-11-29 06:51:34 | CAIDA | RTR-SUC-YUNGAY (192.168.1.4) inalcanzable por SSH (timeout)
+2026-11-29 06:51:36 | FIN | Vigilante NOC finalizado
